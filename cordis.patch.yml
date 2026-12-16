@@ -1,0 +1,5 @@
+# dsh-aurora-frost-theme bundle patch.
+# Inserts the Aurora Frost theme plugin into the composition without modifying app.asar.
+- insert:
+    - id: aurora-frost-theme
+      name: dsh-aurora-frost-theme
