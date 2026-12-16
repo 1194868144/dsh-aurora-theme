@@ -1,6 +1,6 @@
 {
   "name": "dsh-aurora-frost-theme",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Dual-mode Aurora Frost (light) and Aurora Night (dark) glassmorphism theme for DeepSeek Harness with prism shooting stars, black-line Claude-chan brand icon, and collision-free swimming pixel whale-girls.",
   "type": "module",
   "main": "./lib/index.js",
